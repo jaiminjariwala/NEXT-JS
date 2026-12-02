@@ -2,3 +2,5 @@
 node_modules/
 .next/
 .env*.local
+# Retired library: preserve only ignored local configuration and runtime caches.
+/component-library/
