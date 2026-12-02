@@ -1,1 +1,0 @@
-export { FlipCalendar } from './FlipCalendar';
